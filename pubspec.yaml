@@ -1,7 +1,7 @@
 name: openhood_obd_core
-description: A starting point for Dart libraries or applications.
+description: A secure, offline-first OBD-2 communication library for Flutter with a strict 4-layer security architecture.
 version: 1.0.0
-# repository: https://github.com/my_org/my_repo
+repository: https://github.com/3lehr/openhood_obd_core
 
 environment:
   sdk: ^3.10.8
